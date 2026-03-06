@@ -1,0 +1,1 @@
+2026-03-06 06:06:30 [error]: Car validation failed: priceUsd: Path `priceUsd` is required. | PUT /api/cars/69aa21cbff470d8806f00138

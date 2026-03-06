@@ -1,0 +1,9 @@
+2026-03-06 05:37:31 [warn]: Auth middleware error: jwt expired
+2026-03-06 06:03:02 [warn]: Auth middleware error: jwt expired
+2026-03-06 06:06:30 [error]: Car validation failed: priceUsd: Path `priceUsd` is required. | PUT /api/cars/69aa21cbff470d8806f00138
+2026-03-06 06:22:59 [warn]: Auth middleware error: jwt expired
+2026-03-06 06:22:59 [warn]: Auth middleware error: jwt expired
+2026-03-06 06:39:27 [warn]: Auth middleware error: jwt expired
+2026-03-06 06:39:27 [warn]: Auth middleware error: jwt expired
+2026-03-06 10:49:41 [warn]: Auth middleware error: jwt expired
+2026-03-06 10:49:41 [warn]: Auth middleware error: jwt expired
