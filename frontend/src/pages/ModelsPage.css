@@ -1,0 +1,24 @@
+.cars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 24px;
+}
+.car-card {
+  background: white;
+  border-radius: var(--radius);
+  padding: 20px 16px;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: var(--shadow);
+  border: 1.5px solid transparent;
+}
+.car-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); border-color: var(--primary); }
+.car-img-wrap { width: 100%; height: 130px; display: flex; align-items: center; justify-content: center; margin-bottom: 12px; }
+.car-img-wrap img { object-fit: contain; width: 100%; height: 100%; }
+.car-info { text-align: center; }
+.car-name { font-weight: 700; font-size: 0.85rem; letter-spacing: 0.04em; margin-bottom: 4px; }
+.car-price { font-size: 0.8rem; color: var(--gray); }
+.car-price strong { color: #1d1d1f; }
+.skeleton-card.tall { height: 220px; background: #e5e7eb; border-radius: var(--radius); animation: pulse 1.5s infinite; }
+.empty-state { text-align: center; padding: 60px; color: var(--gray); }
+.empty-state span { font-size: 3rem; display: block; margin-bottom: 12px; }

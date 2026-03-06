@@ -1,0 +1,28 @@
+.profile-layout { display: grid; grid-template-columns: 280px 1fr; gap: 24px; align-items: start; }
+.profile-card { background: white; border-radius: var(--radius); padding: 24px; text-align: center; box-shadow: var(--shadow); margin-bottom: 12px; }
+.profile-avatar { width: 64px; height: 64px; border-radius: 50%; background: var(--primary); color: white; font-size: 1.5rem; font-weight: 700; display: flex; align-items: center; justify-content: center; margin: 0 auto 12px; }
+.profile-name { font-size: 1.1rem; font-weight: 700; }
+.profile-email { color: var(--gray); font-size: 0.85rem; margin: 4px 0 12px; }
+.profile-role { padding: 4px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: 500; }
+.profile-role.admin { background: #fef3c7; color: #d97706; }
+.profile-role.user { background: #eff6ff; color: var(--primary); }
+.mt-16 { margin-top: 16px; }
+.mt-8 { margin-top: 8px; }
+.btn-outline-danger { background: transparent; border: 1.5px solid var(--danger); color: var(--danger); padding: 8px 16px; border-radius: var(--radius-sm); font-size: 0.875rem; }
+.btn-outline-danger:hover { background: var(--danger); color: white; }
+.profile-content { display: flex; flex-direction: column; gap: 20px; }
+.profile-section { background: white; border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow); }
+.section-title { font-size: 1rem; font-weight: 600; margin-bottom: 16px; }
+.pw-form { display: flex; flex-direction: column; gap: 12px; max-width: 400px; }
+.admin-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.stat-card { background: var(--light); border-radius: var(--radius-sm); padding: 20px; text-align: center; }
+.stat-num { display: block; font-size: 2rem; font-weight: 700; color: var(--primary); }
+.stat-label { font-size: 0.8rem; color: var(--gray); }
+.saved-grid { display: flex; flex-direction: column; gap: 12px; }
+.saved-car { display: flex; align-items: center; gap: 12px; padding: 12px; border: 1px solid var(--border); border-radius: var(--radius-sm); cursor: pointer; transition: background 0.2s; }
+.saved-car:hover { background: var(--light); }
+.saved-car img { width: 80px; height: 50px; object-fit: contain; }
+.saved-car-name { font-weight: 600; font-size: 0.875rem; }
+.saved-car-price { font-size: 0.8rem; color: var(--gray); }
+.empty-text { color: var(--gray); font-size: 0.875rem; }
+@media (max-width: 768px) { .profile-layout { grid-template-columns: 1fr; } }
